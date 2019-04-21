@@ -25,7 +25,6 @@ Feito por Augusto Vasquez
 Feito por Vinicius Brisotti
 
 # ESPECIFICAÇÃO DE CASO DE USO - CRIAÇÃO DE CONTA PRESTADOR DE SERVIÇO
-![eSpRESTADOR](https://user-images.githubusercontent.com/39110223/56465170-d3d6e700-63ce-11e9-9980-f41c53fa7043.PNG)
 Feito por Vinicius Brisotti
 
 # ESPECIFICAÇÃO DE CASO DE USO - ELABORAÇÃO DE PROPOSTA CLIENTE
