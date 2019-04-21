@@ -29,11 +29,10 @@ Feito por Vinicius Brisotti
 Feito por Vinicius Brisotti
 
 # ESPECIFICAÇÃO DE CASO DE USO - ELABORAÇÃO DE PROPOSTA CLIENTE
-![PropostaEs](https://user-images.githubusercontent.com/39110223/56465085-37f8ab80-63cd-11e9-9863-abad88eaead0.PNG)
+![ESPRESTADORNOVO](https://user-images.githubusercontent.com/39110223/56465236-25cc3c80-63d0-11e9-8d2f-6c1dd763dda7.PNG)
 Feito por Vinicius Brisotti
 
 
-![ESPRESTADORNOVO](https://user-images.githubusercontent.com/39110223/56465236-25cc3c80-63d0-11e9-8d2f-6c1dd763dda7.PNG)
 
 
 
