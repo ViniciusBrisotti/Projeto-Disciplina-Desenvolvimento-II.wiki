@@ -20,6 +20,7 @@ Feito - Vinicius Brisotti
 
 ## Diagrama de Sequencia
 ![Criacao Conta Prestador - Diagrama Sequencia](https://user-images.githubusercontent.com/39110223/57590534-decef400-7502-11e9-9452-746931bc4306.jpg)
+
 Feito - Vinicius Brisotti
 
 ## Diagrama de Projeto
