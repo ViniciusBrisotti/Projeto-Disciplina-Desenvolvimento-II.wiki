@@ -25,12 +25,12 @@ Feito - Vinicius Brisotti
 ## Diagrama de Projeto
 ![augustClass](https://user-images.githubusercontent.com/39110223/57590602-4c7b2000-7503-11e9-9693-fdd28a17cf19.PNG)
 
-Feito - Augusto Vasquez
+Feito - Augusto Vasques
 
 ## Diagrama de Sequencia
 ![seqAugust](https://user-images.githubusercontent.com/39110223/57590603-4e44e380-7503-11e9-89ad-9e2bd27e63c6.PNG)
 
-Feito - Augusto Vasquez
+Feito - Augusto Vasques
 
 
 
