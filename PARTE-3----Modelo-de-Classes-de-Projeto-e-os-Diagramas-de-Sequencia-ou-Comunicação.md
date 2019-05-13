@@ -2,7 +2,7 @@
 ![USECASEMAIN](https://user-images.githubusercontent.com/39110223/57591008-982ec900-7505-11e9-897f-ee756a695fd7.PNG)
 ![classe](https://user-images.githubusercontent.com/39110223/56464993-53fb4d80-63cb-11e9-94d8-30f276036749.PNG)
 
-Rev - Rafael Sanzio
+Feito - Rafael Sanzio
 
 ## Diagrama de Projeto -  Afiliação de Cliente
 ![classRAFA](https://user-images.githubusercontent.com/39110223/57590484-72ec8b80-7502-11e9-8284-7ff8f9364fa4.PNG)
