@@ -1,17 +1,21 @@
 # ## Primeiramente, Segue nosso diagrama de caso de uso atual
 ![USECASEMAIN](https://user-images.githubusercontent.com/39110223/57590452-3751c180-7502-11e9-9056-499f9bb7a3c4.PNG)
+
 Rev - Rafael Sanzio
 
 ## Diagrama de Projeto
 ![classRAFA](https://user-images.githubusercontent.com/39110223/57590484-72ec8b80-7502-11e9-8284-7ff8f9364fa4.PNG)
+
 Feito - Rafael Sanzio
 
 ## Diagrama de Sequencia
 ![seqRAFA](https://user-images.githubusercontent.com/39110223/57590502-a16a6680-7502-11e9-83b6-dbd19d3eef68.PNG)
+
 Feito - Rafael Sanzio
 
 ## Diagrama de Projeto
 ![Criacao Conta Prestador - Diagrama Classe](https://user-images.githubusercontent.com/39110223/57590532-dc6c9a00-7502-11e9-925b-b155835f3578.jpg)
+
 Feito - Vinicius Brisotti
 
 ## Diagrama de Sequencia
@@ -20,10 +24,12 @@ Feito - Vinicius Brisotti
 
 ## Diagrama de Projeto
 ![augustClass](https://user-images.githubusercontent.com/39110223/57590602-4c7b2000-7503-11e9-9693-fdd28a17cf19.PNG)
+
 Feito - Augusto Vasquez
 
 ## Diagrama de Sequencia
 ![seqAugust](https://user-images.githubusercontent.com/39110223/57590603-4e44e380-7503-11e9-89ad-9e2bd27e63c6.PNG)
+
 Feito - Augusto Vasquez
 
 
