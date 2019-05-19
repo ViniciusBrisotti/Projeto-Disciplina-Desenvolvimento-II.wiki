@@ -4,7 +4,6 @@ Feito - Rafael Sanzio
 
 # Caso de Uso - PRINCIPAL
 ![USECASEMAIN](https://user-images.githubusercontent.com/39110223/57591008-982ec900-7505-11e9-897f-ee756a695fd7.PNG)
-![classe](https://user-images.githubusercontent.com/39110223/56464993-53fb4d80-63cb-11e9-94d8-30f276036749.PNG)
 Feito - Vinicius Brisotti
 
 # Diagrama de Sequencia - PRINCIPAL
