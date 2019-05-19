@@ -28,7 +28,7 @@ Feito - Rafael Sanzio
 
 # ESPECIFICAÇÃO DE CASO DE USO - CRIAÇÃO DE CONTA CLIENTE
 ![criarContaCliente](https://user-images.githubusercontent.com/39110223/56465072-f49e3d00-63cc-11e9-94de-ea5089535a99.PNG)
-Feito - Rafael Sanzio
+Feito - Augustos Vasques
 
 # ESPECIFICAÇÃO DE CASO DE USO - CRIAÇÃO DE CONTA PRESTADOR DE SERVIÇO
 ![eSpRESTADOR](https://user-images.githubusercontent.com/39110223/56465170-d3d6e700-63ce-11e9-9980-f41c53fa7043.PNG)
@@ -36,7 +36,7 @@ Feito - Vinicius Brisotti
 
 # ESPECIFICAÇÃO DE CASO DE USO - ELABORAÇÃO DE PROPOSTA CLIENTE
 ![ESPRESTADORNOVO](https://user-images.githubusercontent.com/39110223/56465236-25cc3c80-63d0-11e9-8d2f-6c1dd763dda7.PNG)
-Feito - Augustos Vasques
+Feito - Rafael Sanzio
 
 
 
