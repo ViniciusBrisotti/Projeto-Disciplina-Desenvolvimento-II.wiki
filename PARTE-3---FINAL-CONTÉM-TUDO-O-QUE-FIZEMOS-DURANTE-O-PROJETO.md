@@ -8,11 +8,11 @@ Feito - Vinicius Brisotti
 
 # Diagrama de Sequencia - PRINCIPAL
 ![SequenciaMain](https://user-images.githubusercontent.com/39110223/57985902-1a0e7d00-7a45-11e9-84d1-4aeb6c07bf5c.PNG)
-Feito - Augustos Vasques
+Feito - Augusto Vasques
 
 # Diagrama de Projeto - Afiliação de Cliente
 ![SolicitaAfiliação](https://user-images.githubusercontent.com/39110223/57985978-707bbb80-7a45-11e9-8cfe-07ef1edee069.PNG)
-Feito - Augustos Vasques
+Feito - Augusto Vasques
 
 # Diagrama de Sequencia- Afiliação de Cliente
 ![solicitaSeq](https://user-images.githubusercontent.com/39110223/57986032-17f8ee00-7a46-11e9-914f-c21d5147b129.PNG)
@@ -28,7 +28,7 @@ Feito - Rafael Sanzio
 
 # ESPECIFICAÇÃO DE CASO DE USO - CRIAÇÃO DE CONTA CLIENTE
 ![criarContaCliente](https://user-images.githubusercontent.com/39110223/56465072-f49e3d00-63cc-11e9-94de-ea5089535a99.PNG)
-Feito - Augustos Vasques
+Feito - Augusto Vasques
 
 # ESPECIFICAÇÃO DE CASO DE USO - CRIAÇÃO DE CONTA PRESTADOR DE SERVIÇO
 ![eSpRESTADOR](https://user-images.githubusercontent.com/39110223/56465170-d3d6e700-63ce-11e9-9980-f41c53fa7043.PNG)
