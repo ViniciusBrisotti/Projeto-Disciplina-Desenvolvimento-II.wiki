@@ -16,11 +16,11 @@ Feito - Augustos Vasques
 
 # Diagrama de Sequencia- Afiliação de Cliente
 ![solicitaSeq](https://user-images.githubusercontent.com/39110223/57986032-17f8ee00-7a46-11e9-914f-c21d5147b129.PNG)
-Feito - Rafael Sanzio
+Feito - Vinicius Brisotti
 
 # Diagrama de Projeto - Afiliação de prestador
 ![aPROVAaFLIÇÃO](https://user-images.githubusercontent.com/39110223/57986050-3eb72480-7a46-11e9-9fb9-275098b498da.PNG)
-Feito - Vinicius Brisotti
+Feito - Rafael Sanzio
 
 # Diagrama de Sequencia - Afiliação de prestador
 ![SEQaPROVA](https://user-images.githubusercontent.com/39110223/57986067-68704b80-7a46-11e9-9e04-cdbe3e164e05.PNG)
